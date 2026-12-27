@@ -11,18 +11,13 @@
 
 <style scoped>
 .partnerships-layout {
-  min-height: 100dvh;
   min-width: 0;
+  width: 100%;
   background: var(--page-bg);
   display: flex;
   justify-content: center;
-  padding: 20px 20px 88px;
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 20px 20px 48px;
 }
 
 .layout-content {
@@ -35,20 +30,9 @@
   margin: 0 auto;
 }
 
-
-
-
 @media (max-width: 480px) {
   .partnerships-layout {
-    left: 0;
-    padding: 10px 10px calc(86px + env(safe-area-inset-bottom));
-  }
-}
-
-@media (min-width: 481px) and (max-width: 768px) {
-  .partnerships-layout {
-    left: 0;
-    padding-bottom: calc(96px + env(safe-area-inset-bottom));
+    padding: 10px 10px 32px;
   }
 }
 

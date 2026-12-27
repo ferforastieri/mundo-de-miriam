@@ -8,7 +8,6 @@
 
 <style scoped>
 .about-layout {
-  min-height: 100dvh;
   width: 100%;
   box-sizing: border-box;
   background: var(--page-bg);
