@@ -92,25 +92,6 @@ body, #app {
   #app :is(.contact-icon, .instagram-icon) {
     transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
   }
-
-  #app .site-dock a svg,
-  #app .site-dock a img {
-    transition: transform 0.25s ease;
-  }
-
-  #app .site-dock a:hover svg,
-  #app .site-dock a:hover img {
-    transform: var(--interactive-lift);
-  }
-
-  #app .menu-trigger {
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-  }
-
-  #app .menu-trigger:hover {
-    transform: var(--interactive-lift);
-    box-shadow: var(--interactive-shadow);
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -126,11 +107,8 @@ body, #app {
     .services-section,
     .page-back-button,
     .expand-indicator,
-    .site-dock a svg,
-    .site-dock a img,
     .contact-icon,
-    .instagram-icon,
-    .menu-trigger
+    .instagram-icon
   ) {
     transition: none !important;
   }
@@ -147,18 +125,10 @@ body, #app {
     .services-section,
     .page-back-button,
     .expand-indicator,
-    .site-dock a svg,
-    .site-dock a img,
     .contact-icon,
-    .instagram-icon,
-    .menu-trigger
+    .instagram-icon
   ):hover {
     transform: none !important;
-  }
-
-  #app .site-dock a:hover :is(svg, img) {
-    transform: none !important;
-    box-shadow: none !important;
   }
 }
 

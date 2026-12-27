@@ -8,7 +8,6 @@
 
 <style scoped>
 .home-layout {
-  min-height: 100dvh;
   width: 100%;
   box-sizing: border-box;
   background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);

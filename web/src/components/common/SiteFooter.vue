@@ -11,44 +11,57 @@
         </span>
       </RouterLink>
 
-      <nav class="footer-links" aria-label="Redes sociais e contato">
+      <div class="footer-contact">
         <a
-          href="https://www.instagram.com/mihforastieri/"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Instagram"
-          title="Instagram"
-        >
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8" />
-            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8" />
-            <circle cx="17.4" cy="6.7" r="1.1" fill="currentColor" />
-          </svg>
-        </a>
-
-        <a
+          class="footer-cta"
           href="https://wa.me/5515991962479"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="WhatsApp"
-          title="WhatsApp"
+          aria-label="Vamos conversar pelo WhatsApp"
         >
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12.04 2a9.84 9.84 0 0 0-8.42 14.92L2 22l5.22-1.57A9.94 9.94 0 1 0 12.04 2Zm0 17.98a8 8 0 0 1-4.08-1.12l-.3-.18-3.1.94.96-3.02-.2-.31a7.92 7.92 0 1 1 6.72 3.69Zm4.36-5.94c-.24-.12-1.42-.7-1.64-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.93-1.19-.71-.63-1.19-1.42-1.33-1.66-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.19-.47-.39-.4-.54-.41h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.69 2.58 4.09 3.62.57.25 1.02.39 1.37.5.57.18 1.1.16 1.51.1.46-.07 1.42-.58 1.62-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28Z" />
-          </svg>
+          <span>Vamos conversar</span>
+          <i aria-hidden="true">→</i>
         </a>
 
-        <a
-          href="mailto:cleresmimakeup@gmail.com"
-          aria-label="E-mail"
-          title="E-mail"
-        >
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8" />
-            <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-        </a>
-      </nav>
+        <nav class="footer-links" aria-label="Redes sociais e contato">
+          <a
+            href="https://www.instagram.com/mihforastieri/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            title="Instagram"
+          >
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8" />
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8" />
+              <circle cx="17.4" cy="6.7" r="1.1" fill="currentColor" />
+            </svg>
+          </a>
+
+          <a
+            href="https://wa.me/5515991962479"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp"
+            title="WhatsApp"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2a9.84 9.84 0 0 0-8.42 14.92L2 22l5.22-1.57A9.94 9.94 0 1 0 12.04 2Zm0 17.98a8 8 0 0 1-4.08-1.12l-.3-.18-3.1.94.96-3.02-.2-.31a7.92 7.92 0 1 1 6.72 3.69Zm4.36-5.94c-.24-.12-1.42-.7-1.64-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.93-1.19-.71-.63-1.19-1.42-1.33-1.66-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.19-.47-.39-.4-.54-.41h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.69 2.58 4.09 3.62.57.25 1.02.39 1.37.5.57.18 1.1.16 1.51.1.46-.07 1.42-.58 1.62-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28Z" />
+            </svg>
+          </a>
+
+          <a
+            href="mailto:cleresmimakeup@gmail.com"
+            aria-label="E-mail"
+            title="E-mail"
+          >
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8" />
+              <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </nav>
+      </div>
     </div>
 
     <div class="footer-base">
@@ -77,22 +90,9 @@ export default {
 <style scoped>
 .site-footer {
   width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
   color: #fff;
   background: #552200;
-  box-shadow: 0 16px 38px rgba(85, 34, 0, 0.16);
   box-sizing: border-box;
-}
-
-@media (min-width: 769px) {
-  .site-footer {
-    position: relative;
-    z-index: 10005;
-    width: 100%;
-    max-width: none;
-    margin: 0;
-  }
 }
 
 .footer-main {
@@ -100,7 +100,7 @@ export default {
   align-items: center;
   justify-content: space-between;
   gap: 2rem;
-  padding: 1.5rem 1.75rem;
+  padding: 1.5rem max(1.25rem, calc((100% - 1200px) / 2));
 }
 
 .footer-brand {
@@ -145,6 +145,46 @@ export default {
   letter-spacing: 0.04em;
 }
 
+.footer-contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.85rem 1rem;
+}
+
+.footer-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 38px;
+  padding: 0.45rem 0.95rem;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 999px;
+  font-family: system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+
+.footer-cta i {
+  font-size: 0.95rem;
+  font-style: normal;
+  line-height: 1;
+}
+
+.footer-cta:hover {
+  color: #552200;
+  background: #fff;
+  transform: translateY(-2px);
+}
+
 .footer-links {
   display: flex;
   gap: 0.65rem;
@@ -168,6 +208,7 @@ export default {
   transform: translateY(-2px);
 }
 
+.footer-cta:focus-visible,
 .footer-links a:focus-visible,
 .footer-brand:focus-visible {
   outline: 2px solid #fff;
@@ -183,7 +224,7 @@ export default {
   display: flex;
   justify-content: space-between;
   gap: 1rem;
-  padding: 0.75rem 1.75rem;
+  padding: 0.75rem max(1.25rem, calc((100% - 1200px) / 2)) max(0.75rem, env(safe-area-inset-bottom));
   color: rgba(255, 255, 255, 0.66);
   border-top: 1px solid rgba(255, 255, 255, 0.16);
   font-size: 0.68rem;
@@ -191,10 +232,6 @@ export default {
 }
 
 @media (max-width: 600px) {
-  .site-footer {
-    margin-top: 0;
-  }
-
   .footer-main {
     align-items: center;
     flex-direction: column;
@@ -215,12 +252,8 @@ export default {
     flex-direction: column;
     align-items: center;
     gap: 0.25rem;
-    padding: 0.75rem 1.25rem;
+    padding: 0.75rem 1.25rem max(0.75rem, env(safe-area-inset-bottom));
     text-align: center;
-  }
-
-  .footer-links {
-    align-self: center;
   }
 }
 
@@ -234,13 +267,13 @@ export default {
     font-size: 1.02rem;
   }
 
-  .footer-links {
-    width: 100%;
-    justify-content: space-between;
+  .footer-contact {
+    flex-direction: column;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .footer-cta,
   .footer-links a {
     transition: none;
   }
